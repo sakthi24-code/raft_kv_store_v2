@@ -1,0 +1,4 @@
+# No external libraries are required.
+# Developed and tested with Python 3.10+
+
+Python >= 3.10
